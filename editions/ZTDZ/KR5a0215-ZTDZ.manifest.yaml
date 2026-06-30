@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5a0215/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0215/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 黃籙五苦輪燈儀
+  date: '2015-08-28 23:40:59.721510'
+  source:
+    repository: kanripo
+    path: KR5a0215
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0215_000-ZTDZ.yaml, hash: 'sha256:a15244d0c76b2ad79a225eda94b98ea2bd27301c3eba5c4bf5704c7d98f726be'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0215_000-ZTDZ.markers.yaml, hash: 'sha256:6433cace6795be84b0ed48102d15efd99bdfe1193fb3f85b00293cdde8e7f0da'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0215_SJB_000-030594b
+    span:
+    - body
+    - 0
+    - 1169
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:edf140a3aede3d859e6c993fe90dad90382462fffafdf78e416a406cb9d8e553
